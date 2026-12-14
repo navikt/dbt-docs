@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 env:
   DBT_I_NAV_ZIP_URL: https://github.com/navikt/dbt-i-nav/releases/latest/download/dbt-i-nav-dist.zip
