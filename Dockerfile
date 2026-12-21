@@ -10,7 +10,7 @@ COPY pkg pkg
 
 RUN go build -o dbt-docs
 
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 WORKDIR /app
 
 COPY --from=builder /src/dbt-docs /app/dbt-docs
